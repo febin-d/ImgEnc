@@ -1,0 +1,34 @@
+# IDEs
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+*.egg-info/
+backend/temp/
+
+# Flutter / Dart
+frontend/build/
+frontend/.dart_tool/
+frontend/.flutter-plugins*
+frontend/.metadata
+frontend/pubspec.lock # Keep if it's an app, ignore if it's a package. Usually kept for apps.
+*.txt # Ignore logs and build outputs
+*.log
+
+# Build and Release Artifacts
+dist/
+build/
+Imgenc_Release/
+temp/
+
+# OS Generated
+.DS_Store
+Thumbs.db
